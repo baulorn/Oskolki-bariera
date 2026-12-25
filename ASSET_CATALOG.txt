@@ -1,0 +1,36 @@
+КАТАЛОГ АССЕТОВ — ОСКОЛКИ БАРЬЕРА
+
+Всего изображений: 22
+
+ПО ФОРМАТАМ:
+.png: 22
+
+ПО ПАПКАМ:
+Oskolki/Cinematic: 10
+Oskolki/GameUI: 7
+Oskolki/MainMenu: 3
+Oskolki/MainMenu/Buttons: 2
+
+СПИСОК ФАЙЛОВ:
+frame_01.png | 2720 × 1536 | 7029.2 КБ | assets/Oskolki/Cinematic/frame_01.png
+frame_02.png | 2720 × 1536 | 4855.9 КБ | assets/Oskolki/Cinematic/frame_02.png
+frame_03.png | 2720 × 1536 | 7129.1 КБ | assets/Oskolki/Cinematic/frame_03.png
+frame_04.png | 2720 × 1536 | 5531.0 КБ | assets/Oskolki/Cinematic/frame_04.png
+frame_05.png | 2720 × 1536 | 6548.1 КБ | assets/Oskolki/Cinematic/frame_05.png
+frame_06.png | 2720 × 1536 | 5738.0 КБ | assets/Oskolki/Cinematic/frame_06.png
+frame_07.png | 2720 × 1536 | 5634.2 КБ | assets/Oskolki/Cinematic/frame_07.png
+frame_08.png | 2720 × 1536 | 5053.1 КБ | assets/Oskolki/Cinematic/frame_08.png
+frame_09.png | 2720 × 1536 | 3787.7 КБ | assets/Oskolki/Cinematic/frame_09.png
+frame_10.png | 2720 × 1536 | 6784.5 КБ | assets/Oskolki/Cinematic/frame_10.png
+Gemini_Generated_Image_46281cf09a3b19cc (1).png | 704 × 1408 | 1565.3 КБ | assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc (1).png
+Gemini_Generated_Image_46281cf09a3b19cc (2).png | 1024 × 1024 | 1957.2 КБ | assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc (2).png
+Gemini_Generated_Image_46281cf09a3b19cc (3).png | 1024 × 1024 | 1792.4 КБ | assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc (3).png
+Gemini_Generated_Image_46281cf09a3b19cc.png | 576 × 1728 | 2330.2 КБ | assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc.png
+Диалог.png | 1344 × 756 | 1721.9 КБ | assets/Oskolki/GameUI/Диалог.png
+кнопка выбора.png | 2048 × 512 | 1740.1 КБ | assets/Oskolki/GameUI/кнопка выбора.png
+Перс.png | 864 × 1152 | 1585.4 КБ | assets/Oskolki/GameUI/Перс.png
+button_frame.png | 1792 × 576 | 1344.7 КБ | assets/Oskolki/MainMenu/Buttons/button_frame.png
+button_frame_old.png | 1792 × 576 | 1295.6 КБ | assets/Oskolki/MainMenu/Buttons/button_frame_old.png
+logo.png | 1024 × 1024 | 1012.5 КБ | assets/Oskolki/MainMenu/logo.png
+logo_old.png | 1024 × 1024 | 859.9 КБ | assets/Oskolki/MainMenu/logo_old.png
+menu.png | 1024 × 1024 | 1231.5 КБ | assets/Oskolki/MainMenu/menu.png

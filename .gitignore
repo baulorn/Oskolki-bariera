@@ -26,3 +26,32 @@ desktop.ini
 .env
 .env.*
 !.env.example
+
+# Local builds and verification directories
+/build*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CMakeUserPresets.json
+
+# Local user save data (keep the placeholder)
+/saves/*
+!/saves/.gitkeep
+
+# IDE and editor user files
+.vs/
+*.user
+*.suo
+*.swp
+*~
+!.vscode/c_cpp_properties.json
+
+# Local secrets and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+*.secret
+.secrets/

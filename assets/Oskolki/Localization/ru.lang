@@ -1,0 +1,28 @@
+
+# Основной язык игры — русский
+
+menu.new_game=Новая игра
+menu.continue=Продолжить
+menu.load_game=Загрузить игру
+menu.settings=Настройки
+menu.exit=Выход
+
+pause.title=Пауза
+pause.resume=Продолжить
+pause.settings=Настройки
+pause.main_menu=Главное меню
+
+settings.title=Настройки
+settings.language=Язык
+settings.fullscreen=Полноэкранный режим
+settings.on=Вкл.
+settings.off=Выкл.
+settings.back=Назад
+
+loading.title=Загрузка...
+loading.chronicles=Чтение хроник...
+
+common.yes=Да
+common.no=Нет
+common.back=Назад
+common.cancel=Отмена

@@ -1,0 +1,28 @@
+
+# Main game language — English
+
+menu.new_game=New Game
+menu.continue=Continue
+menu.load_game=Load Game
+menu.settings=Settings
+menu.exit=Exit
+
+pause.title=Paused
+pause.resume=Resume
+pause.settings=Settings
+pause.main_menu=Main Menu
+
+settings.title=Settings
+settings.language=Language
+settings.fullscreen=Fullscreen
+settings.on=On
+settings.off=Off
+settings.back=Back
+
+loading.title=Loading...
+loading.chronicles=Reading chronicles...
+
+common.yes=Yes
+common.no=No
+common.back=Back
+common.cancel=Cancel

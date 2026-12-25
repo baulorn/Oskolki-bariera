@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ассеты — Осколки барьера</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #111116;
+    color: #eee;
+    font-family: Segoe UI, Arial, sans-serif;
+}
+header {
+    padding: 22px;
+    background: #1b1b24;
+    border-bottom: 1px solid #444;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+h1 { margin: 0 0 8px; }
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+input, select {
+    padding: 11px;
+    background: #292936;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 6px;
+}
+input { min-width: 260px; }
+main { padding: 22px; }
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fill, minmax(230px, 1fr));
+    gap: 16px;
+}
+.card {
+    background: #20202a;
+    border: 1px solid #383844;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.card a {
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #292936;
+    background-image:
+        linear-gradient(45deg, #343440 25%, transparent 25%),
+        linear-gradient(-45deg, #343440 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #343440 75%),
+        linear-gradient(-45deg, transparent 75%, #343440 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+}
+.card img {
+    max-width: 100%;
+    max-height: 190px;
+    object-fit: contain;
+}
+.info {
+    padding: 12px;
+    font-size: 13px;
+    color: #bbb;
+}
+.info b {
+    color: white;
+    overflow-wrap: anywhere;
+}
+.info p { margin: 5px 0; }
+.info small {
+    overflow-wrap: anywhere;
+    color: #888;
+}
+.hidden { display: none; }
+</style>
+</head>
+<body>
+<header>
+<h1>Осколки барьера — галерея ассетов</h1>
+<div>Найдено изображений: 22</div>
+<div class="controls">
+<input id="search" placeholder="Поиск по названию или пути...">
+<select id="folder">
+<option value="">Все папки</option>
+<option value="oskolki/cinematic">Oskolki/Cinematic (10)</option><option value="oskolki/gameui">Oskolki/GameUI (7)</option><option value="oskolki/mainmenu">Oskolki/MainMenu (3)</option><option value="oskolki/mainmenu/buttons">Oskolki/MainMenu/Buttons (2)</option>
+</select>
+</div>
+</header>
+<main>
+<div class="grid" id="grid">
+
+        <article class="card">
+            <a href="../assets/Oskolki/Cinematic/frame_01.png" target="_blank">
+                <img src="../assets/Oskolki/Cinematic/frame_01.png" loading="lazy"
+                     alt="frame_01.png">
+            </a>
+            <div class="info">
+                <b>frame_01.png</b>
+                <p>2720 × 1536</p>
+                <p>7029.2 КБ · .png</p>
+                <small>assets/Oskolki/Cinematic/frame_01.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/Cinematic/frame_02.png" target="_blank">
+                <img src="../assets/Oskolki/Cinematic/frame_02.png" loading="lazy"
+                     alt="frame_02.png">
+            </a>
+            <div class="info">
+                <b>frame_02.png</b>
+                <p>2720 × 1536</p>
+                <p>4855.9 КБ · .png</p>
+                <small>assets/Oskolki/Cinematic/frame_02.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/Cinematic/frame_03.png" target="_blank">
+                <img src="../assets/Oskolki/Cinematic/frame_03.png" loading="lazy"
+                     alt="frame_03.png">
+            </a>
+            <div class="info">
+                <b>frame_03.png</b>
+                <p>2720 × 1536</p>
+                <p>7129.1 КБ · .png</p>
+                <small>assets/Oskolki/Cinematic/frame_03.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/Cinematic/frame_04.png" target="_blank">
+                <img src="../assets/Oskolki/Cinematic/frame_04.png" loading="lazy"
+                     alt="frame_04.png">
+            </a>
+            <div class="info">
+                <b>frame_04.png</b>
+                <p>2720 × 1536</p>
+                <p>5531.0 КБ · .png</p>
+                <small>assets/Oskolki/Cinematic/frame_04.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/Cinematic/frame_05.png" target="_blank">
+                <img src="../assets/Oskolki/Cinematic/frame_05.png" loading="lazy"
+                     alt="frame_05.png">
+            </a>
+            <div class="info">
+                <b>frame_05.png</b>
+                <p>2720 × 1536</p>
+                <p>6548.1 КБ · .png</p>
+                <small>assets/Oskolki/Cinematic/frame_05.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/Cinematic/frame_06.png" target="_blank">
+                <img src="../assets/Oskolki/Cinematic/frame_06.png" loading="lazy"
+                     alt="frame_06.png">
+            </a>
+            <div class="info">
+                <b>frame_06.png</b>
+                <p>2720 × 1536</p>
+                <p>5738.0 КБ · .png</p>
+                <small>assets/Oskolki/Cinematic/frame_06.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/Cinematic/frame_07.png" target="_blank">
+                <img src="../assets/Oskolki/Cinematic/frame_07.png" loading="lazy"
+                     alt="frame_07.png">
+            </a>
+            <div class="info">
+                <b>frame_07.png</b>
+                <p>2720 × 1536</p>
+                <p>5634.2 КБ · .png</p>
+                <small>assets/Oskolki/Cinematic/frame_07.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/Cinematic/frame_08.png" target="_blank">
+                <img src="../assets/Oskolki/Cinematic/frame_08.png" loading="lazy"
+                     alt="frame_08.png">
+            </a>
+            <div class="info">
+                <b>frame_08.png</b>
+                <p>2720 × 1536</p>
+                <p>5053.1 КБ · .png</p>
+                <small>assets/Oskolki/Cinematic/frame_08.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/Cinematic/frame_09.png" target="_blank">
+                <img src="../assets/Oskolki/Cinematic/frame_09.png" loading="lazy"
+                     alt="frame_09.png">
+            </a>
+            <div class="info">
+                <b>frame_09.png</b>
+                <p>2720 × 1536</p>
+                <p>3787.7 КБ · .png</p>
+                <small>assets/Oskolki/Cinematic/frame_09.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/Cinematic/frame_10.png" target="_blank">
+                <img src="../assets/Oskolki/Cinematic/frame_10.png" loading="lazy"
+                     alt="frame_10.png">
+            </a>
+            <div class="info">
+                <b>frame_10.png</b>
+                <p>2720 × 1536</p>
+                <p>6784.5 КБ · .png</p>
+                <small>assets/Oskolki/Cinematic/frame_10.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc%20%281%29.png" target="_blank">
+                <img src="../assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc%20%281%29.png" loading="lazy"
+                     alt="Gemini_Generated_Image_46281cf09a3b19cc (1).png">
+            </a>
+            <div class="info">
+                <b>Gemini_Generated_Image_46281cf09a3b19cc (1).png</b>
+                <p>704 × 1408</p>
+                <p>1565.3 КБ · .png</p>
+                <small>assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc (1).png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc%20%282%29.png" target="_blank">
+                <img src="../assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc%20%282%29.png" loading="lazy"
+                     alt="Gemini_Generated_Image_46281cf09a3b19cc (2).png">
+            </a>
+            <div class="info">
+                <b>Gemini_Generated_Image_46281cf09a3b19cc (2).png</b>
+                <p>1024 × 1024</p>
+                <p>1957.2 КБ · .png</p>
+                <small>assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc (2).png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc%20%283%29.png" target="_blank">
+                <img src="../assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc%20%283%29.png" loading="lazy"
+                     alt="Gemini_Generated_Image_46281cf09a3b19cc (3).png">
+            </a>
+            <div class="info">
+                <b>Gemini_Generated_Image_46281cf09a3b19cc (3).png</b>
+                <p>1024 × 1024</p>
+                <p>1792.4 КБ · .png</p>
+                <small>assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc (3).png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc.png" target="_blank">
+                <img src="../assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc.png" loading="lazy"
+                     alt="Gemini_Generated_Image_46281cf09a3b19cc.png">
+            </a>
+            <div class="info">
+                <b>Gemini_Generated_Image_46281cf09a3b19cc.png</b>
+                <p>576 × 1728</p>
+                <p>2330.2 КБ · .png</p>
+                <small>assets/Oskolki/GameUI/Gemini_Generated_Image_46281cf09a3b19cc.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/GameUI/%D0%94%D0%B8%D0%B0%D0%BB%D0%BE%D0%B3.png" target="_blank">
+                <img src="../assets/Oskolki/GameUI/%D0%94%D0%B8%D0%B0%D0%BB%D0%BE%D0%B3.png" loading="lazy"
+                     alt="Диалог.png">
+            </a>
+            <div class="info">
+                <b>Диалог.png</b>
+                <p>1344 × 756</p>
+                <p>1721.9 КБ · .png</p>
+                <small>assets/Oskolki/GameUI/Диалог.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/GameUI/%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B0%20%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B0.png" target="_blank">
+                <img src="../assets/Oskolki/GameUI/%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B0%20%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B0.png" loading="lazy"
+                     alt="кнопка выбора.png">
+            </a>
+            <div class="info">
+                <b>кнопка выбора.png</b>
+                <p>2048 × 512</p>
+                <p>1740.1 КБ · .png</p>
+                <small>assets/Oskolki/GameUI/кнопка выбора.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/GameUI/%D0%9F%D0%B5%D1%80%D1%81.png" target="_blank">
+                <img src="../assets/Oskolki/GameUI/%D0%9F%D0%B5%D1%80%D1%81.png" loading="lazy"
+                     alt="Перс.png">
+            </a>
+            <div class="info">
+                <b>Перс.png</b>
+                <p>864 × 1152</p>
+                <p>1585.4 КБ · .png</p>
+                <small>assets/Oskolki/GameUI/Перс.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/MainMenu/Buttons/button_frame.png" target="_blank">
+                <img src="../assets/Oskolki/MainMenu/Buttons/button_frame.png" loading="lazy"
+                     alt="button_frame.png">
+            </a>
+            <div class="info">
+                <b>button_frame.png</b>
+                <p>1792 × 576</p>
+                <p>1344.7 КБ · .png</p>
+                <small>assets/Oskolki/MainMenu/Buttons/button_frame.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/MainMenu/Buttons/button_frame_old.png" target="_blank">
+                <img src="../assets/Oskolki/MainMenu/Buttons/button_frame_old.png" loading="lazy"
+                     alt="button_frame_old.png">
+            </a>
+            <div class="info">
+                <b>button_frame_old.png</b>
+                <p>1792 × 576</p>
+                <p>1295.6 КБ · .png</p>
+                <small>assets/Oskolki/MainMenu/Buttons/button_frame_old.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/MainMenu/logo.png" target="_blank">
+                <img src="../assets/Oskolki/MainMenu/logo.png" loading="lazy"
+                     alt="logo.png">
+            </a>
+            <div class="info">
+                <b>logo.png</b>
+                <p>1024 × 1024</p>
+                <p>1012.5 КБ · .png</p>
+                <small>assets/Oskolki/MainMenu/logo.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/MainMenu/logo_old.png" target="_blank">
+                <img src="../assets/Oskolki/MainMenu/logo_old.png" loading="lazy"
+                     alt="logo_old.png">
+            </a>
+            <div class="info">
+                <b>logo_old.png</b>
+                <p>1024 × 1024</p>
+                <p>859.9 КБ · .png</p>
+                <small>assets/Oskolki/MainMenu/logo_old.png</small>
+            </div>
+        </article>
+        
+        <article class="card">
+            <a href="../assets/Oskolki/MainMenu/menu.png" target="_blank">
+                <img src="../assets/Oskolki/MainMenu/menu.png" loading="lazy"
+                     alt="menu.png">
+            </a>
+            <div class="info">
+                <b>menu.png</b>
+                <p>1024 × 1024</p>
+                <p>1231.5 КБ · .png</p>
+                <small>assets/Oskolki/MainMenu/menu.png</small>
+            </div>
+        </article>
+        
+</div>
+</main>
+<script>
+const search = document.getElementById("search");
+const folder = document.getElementById("folder");
+const cards = [...document.querySelectorAll(".card")];
+
+function filter() {
+    const q = search.value.toLowerCase();
+    const f = folder.value;
+
+    cards.forEach(card => {
+        const text = card.innerText.toLowerCase();
+        const matchesText = text.includes(q);
+        const matchesFolder = !f ||
+            card.innerText.toLowerCase().includes(f);
+
+        card.classList.toggle(
+            "hidden", !(matchesText && matchesFolder)
+        );
+    });
+}
+
+search.addEventListener("input", filter);
+folder.addEventListener("change", filter);
+</script>
+</body>
+</html>

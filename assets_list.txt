@@ -1,0 +1,26 @@
+﻿
+FullName                                                                       Length
+--------                                                                       ------
+C:\My Game\OskolkiBarera\assets\Oskolki\fix_alpha.py                             1082
+C:\My Game\OskolkiBarera\assets\Oskolki\Cinematic\frame_01.png                7197856
+C:\My Game\OskolkiBarera\assets\Oskolki\Cinematic\frame_02.png                4972475
+C:\My Game\OskolkiBarera\assets\Oskolki\Cinematic\frame_03.png                7300206
+C:\My Game\OskolkiBarera\assets\Oskolki\Cinematic\frame_04.png                5663712
+C:\My Game\OskolkiBarera\assets\Oskolki\Cinematic\frame_05.png                6705238
+C:\My Game\OskolkiBarera\assets\Oskolki\Cinematic\frame_06.png                5875691
+C:\My Game\OskolkiBarera\assets\Oskolki\Cinematic\frame_07.png                5769379
+C:\My Game\OskolkiBarera\assets\Oskolki\Cinematic\frame_08.png                5174368
+C:\My Game\OskolkiBarera\assets\Oskolki\Cinematic\frame_09.png                3878613
+C:\My Game\OskolkiBarera\assets\Oskolki\Cinematic\frame_10.png                6947304
+C:\My Game\OskolkiBarera\assets\Oskolki\Fonts\font.ttf                        1045956
+C:\My Game\OskolkiBarera\assets\Oskolki\Fonts\font.ttf.ttf                    1045956
+C:\My Game\OskolkiBarera\assets\Oskolki\Fonts\ПОЛОЖИ_СЮДА_font.ttf.txt             84
+C:\My Game\OskolkiBarera\assets\Oskolki\Localization\en.lang                      530
+C:\My Game\OskolkiBarera\assets\Oskolki\Localization\ru.lang                      739
+C:\My Game\OskolkiBarera\assets\Oskolki\MainMenu\logo.png                     1036849
+C:\My Game\OskolkiBarera\assets\Oskolki\MainMenu\logo_old.png                  880568
+C:\My Game\OskolkiBarera\assets\Oskolki\MainMenu\menu.png                     1261103
+C:\My Game\OskolkiBarera\assets\Oskolki\MainMenu\Buttons\button_frame.png     1376975
+C:\My Game\OskolkiBarera\assets\Oskolki\MainMenu\Buttons\button_frame_old.png 1326670
+
+
